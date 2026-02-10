@@ -1,6 +1,8 @@
 # Zomato_Sales_Analysis
 "Interactive Power BI dashboard analyzing Zomato sales data to identify market gaps and consumer cost trends."
-# Zomato Sales & Market Analysis Dashboard
+# Zomato Sales & Market ![1000072236](https://github.com/user-attachments/assets/d54c765b-5432-4b22-b9a1-772776ca03d7)
+![1000072235](https://github.com/user-attachments/assets/03ba1fdb-74df-4b74-aebc-d195894a2579)
+Analysis Dashboard
 
 ## Project Overview
 An end-to-end data visualization project using **Power BI** to analyze the restaurant landscape in Bangalore. The dashboard provides actionable insights into market efficiency and consumer behavior.
